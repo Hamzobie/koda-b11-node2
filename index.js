@@ -1,4 +1,6 @@
-import * as converter from "../Node2/convertDate.js"
+import convertDate from "./convertDateMoment.js"
+import  convertDateMan  from "./convertDateManual.js"
 
-// converter.convertDate()
-converter.convertDateMan()
+
+// convertDate()
+convertDateMan()
